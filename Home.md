@@ -32,7 +32,7 @@ https://github.com/xbmcrus/XBMC.ru-forum-Add-ons/blob/master/repository.ru.zip?r
 Путь "Система(Настройки) -> Дополнения -> Загрузить дополнения -> XBMC.ru Forums Add-ons"
 Открыв плагин, жмём на "Репозиторий дополнений"
 
-В нём установщики репо русских разработчиков Silen , Seppius , NuisMons, HAL9000 , steeve && nightik, DiMartino, TDW1980, mrstealth, Tolin и многих других.
+В нём установщики репо русских разработчиков Silen , Seppius , NuisMons, HAL9000, steeve && nightik, DiMartino, TDW1980, mrstealth, Tolin и многих других.
 
 Кроме того в категориях "Видео дополнения", "Службы" и т.д. имеются отдельно взятые плагины.
 Seppius репо включает множество плагинов практически всех разработчиков.
